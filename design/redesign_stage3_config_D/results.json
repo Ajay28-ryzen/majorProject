@@ -1,0 +1,229 @@
+{
+ "PAR": {
+  "plate_x": 170.0,
+  "plate_z": 230.0,
+  "corner_r": 8.0,
+  "t_bottom": 3.0,
+  "t_mid": 3.0,
+  "t_top": 3.0,
+  "wheel_d": 68.0,
+  "wheel_w": 27.0,
+  "axle_z": 75.0,
+  "track_shift": 10.0,
+  "motor_d": 37.0,
+  "motor_len": 62.0,
+  "motor_inner_x": 29.0,
+  "motor_below_axle": 10.34,
+  "mid_y": [
+   41.0,
+   44.0
+  ],
+  "top_y": [
+   82.0,
+   85.0
+  ],
+  "mast_len": 650.0,
+  "mast_od": 30.0,
+  "mast_wall": 2.0,
+  "mast_z": -60.0,
+  "ballast_t": 34.0,
+  "ballast_x": 42.0,
+  "ballast_z0": 30.0,
+  "ballast_z1": 113.0,
+  "axle_y": 10.34,
+  "P": 23.66,
+  "wheel_centre_x": 105.72,
+  "wheel_outer_x": 119.22,
+  "wheel_inner_x": 92.22,
+  "slot_x0": 27.0,
+  "slot_w": 33.5,
+  "ballast_kg": 0.93,
+  "motor_bottom_above_floor": 15.5,
+  "ballast_z_c": 71.5,
+  "ballast_top_y": 37.0
+ },
+ "RES": {
+  "P": 23.66,
+  "mass_kg": 5.18,
+  "cg": {
+   "x": 0.0,
+   "z": 1.9,
+   "h": 160.1
+  },
+  "tip_forward_deg": 24.5,
+  "tip_rearward_deg": 25.7,
+  "tip_lateral_deg": 36.7,
+  "a_tip_forward": 4.48,
+  "a_tip_rearward": 4.71,
+  "a_tip_lateral": 7.3,
+  "sensitivity_mass_kg_and_worst_static_tip_deg": {
+   "nominal": [
+    5.18,
+    24.5
+   ],
+   "no ballast": [
+    4.25,
+    18.4
+   ],
+   "ballast 0.5 kg": [
+    4.75,
+    22.5
+   ],
+   "motors 170 g each": [
+    5.23,
+    24.7
+   ],
+   "mast 30x5 wall (CAD tube)": [
+    5.42,
+    23.1
+   ],
+   "shell +30 %": [
+    5.61,
+    24.0
+   ],
+   "head/pod mass +50 %": [
+    5.24,
+    23.8
+   ]
+  }
+ },
+ "CALC": {
+  "mast": {
+   "I_mm4": 17329,
+   "k_N_per_mm": 13.1,
+   "f_Hz": 25.7,
+   "tip_deflection_mm_per_N": 0.077
+  },
+  "mast_cad_5mm_wall": {
+   "I_mm4": 31907,
+   "k_N_per_mm": 24.0,
+   "f_Hz": 33.0
+  },
+  "mast_pvc_30x20": {
+   "k_N_per_mm": 1.05,
+   "f_Hz": 7.3
+  },
+  "mast_impact": {
+   "decel_m_s2": 6.25,
+   "force_N": 3.7,
+   "moment_Nm": 2.37,
+   "stress_MPa": 2.1,
+   "yield_6063T6_MPa": 170,
+   "margin": 82.7
+  },
+  "clamp_screws": {
+   "load_per_screw_N": 10.8,
+   "M4_8p8_tension_capacity_N": 4917,
+   "margin": 456
+  },
+  "ballast_screws": {
+   "shock_load_N": 27.4,
+   "per_screw_N": 6.8,
+   "M4_shear_capacity_N": 6048,
+   "margin": 884,
+   "thread_engagement_mm": 7.0,
+   "rule_1p5d_mm": 6.0
+  },
+  "bottom_plate_central_strip": {
+   "load_N_3g": 32.8,
+   "span_mm": 100.5,
+   "strip_w_mm": 54.0,
+   "stress_MPa": 10.2,
+   "yield_5052H32_MPa": 160,
+   "margin": 15.7,
+   "deflection_mm": 0.08
+  },
+  "bottom_plate_if_acrylic": {
+   "stress_MPa": 10.2,
+   "deflection_mm": 1.79
+  },
+  "caps_compression": {
+   "mass_above_mid_deck_kg": 2.67,
+   "pressure_MPa": 0.006,
+   "PETG_limit_MPa": 40
+  },
+  "drive": {
+   "0 deg slope": {
+    "torque_per_motor_kgcm": 0.13
+   },
+   "2 deg slope": {
+    "torque_per_motor_kgcm": 0.29
+   },
+   "5 deg slope": {
+    "torque_per_motor_kgcm": 0.52
+   },
+   "pivot in place": {
+    "mu 0.5": 2.7,
+    "mu 0.7": 3.78,
+    "mu 0.9": 4.86
+   },
+   "motor (supplier table)": {
+    "rated_kgcm": 3.0,
+    "rated_rpm": 85.0,
+    "rated_A": 0.65,
+    "stall_kgcm_conservative": 4.8,
+    "stall_kgcm_best": 12.0,
+    "stall_A": 2.4,
+    "noload_rpm": 110.0
+   },
+   "speed_at_rated_load_m_s": 0.3,
+   "speed_no_load_m_s": 0.39,
+   "pivot_current_A_per_motor_at_rated_torque": 0.65,
+   "TB6612 channel limit_A (continuous / peak)": "1.2 / 3.2",
+   "battery_current_all_four_at_rated_A": 2.6
+  },
+  "clearance": {
+   "plate_underside_mm": 23.66,
+   "motor_underside_mm": 15.5,
+   "original_lowest_non_wheel_mm": 7.2,
+   "requirement_mm": 20
+  },
+  "geometry": {
+   "wheelbase_mm": 150.0,
+   "overall_width_mm": 238.4,
+   "plate": [
+    170.0,
+    230.0
+   ],
+   "wheel_inner_to_plate_edge_mm": 7.22,
+   "ballast": [
+    42.0,
+    83.0,
+    34.0
+   ],
+   "ballast_top_y": 37.0,
+   "gap_ballast_to_mid_plate_mm": 4.0,
+   "total_height_to_pod_top_mm": 904.2
+  }
+ },
+ "SLOTS": [
+  {
+   "id": "S1",
+   "x0": -27.0,
+   "x1": -85.0,
+   "zc": -75.0,
+   "w": 33.5
+  },
+  {
+   "id": "S2",
+   "x0": -27.0,
+   "x1": -85.0,
+   "zc": 75.0,
+   "w": 33.5
+  },
+  {
+   "id": "S3",
+   "x0": 27.0,
+   "x1": 85.0,
+   "zc": -75.0,
+   "w": 33.5
+  },
+  {
+   "id": "S4",
+   "x0": 27.0,
+   "x1": 85.0,
+   "zc": 75.0,
+   "w": 33.5
+  }
+ ]
+}

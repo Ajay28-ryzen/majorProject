@@ -1,0 +1,32 @@
+setting,Model A v1,Model A v2,Model B v1,Model B v2
+network,YOLOv8n,YOLOv8n,YOLOv8n,YOLOv8s
+parameters (million),3.1,3.1,3.1,11.1
+classes,screen,screen,BP HR PULSE RESP SPO2,BP HR RESP SPO2
+training images,942,1398,1037,1754
+validation images,37,37,101,101
+image size,640,960,640,800
+batch,16,8,16,8
+max epochs,60,60,100,80
+patience,20,20,30,25
+epochs run,31,59,50,71
+best epoch,11,39,20,46
+optimizer,AdamW (auto),AdamW (auto),AdamW (auto),AdamW
+start learning rate,0.002,0.002,0.00111,0.00125
+final learning rate factor (lrf),0.01,0.01,0.01,0.01
+learning-rate decay,linear,linear,linear,cosine
+warm-up epochs,3,3,3,3
+weight decay,0.0005,0.0005,0.0005,0.001
+loss weights box/cls/dfl,7.5/0.5/1.5,7.5/0.5/1.5,7.5/0.5/1.5,7.5/0.5/1.5
+mosaic (closed for last N epochs),1.0 (10),1.0 (10),1.0 (15),1.0 (10)
+scale,0.5,0.7,0.5,0.6
+translate,0.1,0.1,0.1,0.12
+rotation degrees,0,3,0,4
+left-right flip,0.5,0.5,0,0
+mixup,0,0,0,0.1
+brightness (hsv_v),0.4,0.5,0.4,0.55
+mixed precision (AMP),yes,yes,yes,yes
+seed,0,0,0,0
+offline augmentation,Roboflow 3x copies,Roboflow 3x + 456 zoom-out copies,Roboflow 3x + 362 Model-A crops,Roboflow 3x + Model-A crops + 717 CCTV-degraded copies
+validation mAP50 at best epoch,0.975,0.975,0.723,0.864
+validation mAP50-95 at best epoch,0.967,0.925,0.415,0.477
+training time on RTX 3050,6 min,36 min,11 min,not fully recorded (resumed)

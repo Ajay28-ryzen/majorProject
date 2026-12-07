@@ -1,0 +1,166 @@
+{
+  "folders": [
+    {
+      "name": "vitals",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": false,
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/venv_yolo": true
+    },
+    "files.watcherExclude": {
+      "**/venv_yolo/**": true,
+      "**/train/**": true,
+      "**/val/**": true,
+      "**/valid/**": true,
+      "**/test*/**": true,
+      "**/val_acrop*/**": true,
+      "**/region_crops/**": true
+    },
+    "search.exclude": {
+      "**/venv_yolo": true,
+      "**/train": true,
+      "**/val": true,
+      "**/val_acrop*": true,
+      "**/test*": true,
+      "**/*.zip": true
+    },
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "terminal.integrated.env.windows": {
+      "PATH": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo\\Scripts;${env:PATH}",
+      "VIRTUAL_ENV": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo"
+    },
+    "terminal.integrated.cwd": "D:\\major project\\vitals_monitor_reading\\04_pipeline_A_plus_B"
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "1. Whole system (A+B+C) on the demo photos",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "images"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "2. Whole system on my own image or folder",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "images",
+          "${input:imagePath}"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "3. Whole system: live webcam",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "webcam"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "4. Whole system on a video file",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "video",
+          "${input:videoPath}"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "5. Robot snapshot (15 camera frames, voted)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "snapshot",
+          "15"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "6. Models A+B only (locate vitals, no reading)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": [
+          "images",
+          "--noread"
+        ],
+        "cwd": "${workspaceFolder:vitals}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "7. Model A v2 alone (screen detector) on its demo photos",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/01_model_A_screen_detector/demo_model_a.py",
+        "args": [
+          "images",
+          "--weights",
+          "${workspaceFolder:vitals}/01_model_A_screen_detector/v2_retrain/model_a2/runs/screen_v2/weights/best.pt"
+        ],
+        "cwd": "${workspaceFolder:vitals}/01_model_A_screen_detector"
+      },
+      {
+        "name": "8. Model A v1 alone (screen detector) on its demo photos",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/01_model_A_screen_detector/demo_model_a.py",
+        "args": [
+          "images",
+          "--weights",
+          "${workspaceFolder:vitals}/01_model_A_screen_detector/model_a/runs/screen_v1/weights/best.pt"
+        ],
+        "cwd": "${workspaceFolder:vitals}/01_model_A_screen_detector"
+      },
+      {
+        "name": "9. Inspect all trained models (sizes, classes, best scores)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:vitals}/inspect_models.py",
+        "cwd": "${workspaceFolder:vitals}"
+      }
+    ],
+    "inputs": [
+      {
+        "id": "imagePath",
+        "type": "promptString",
+        "description": "Full path of an image or a folder of images"
+      },
+      {
+        "id": "videoPath",
+        "type": "promptString",
+        "description": "Full path of a video file"
+      }
+    ]
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.debugpy"
+    ]
+  }
+}

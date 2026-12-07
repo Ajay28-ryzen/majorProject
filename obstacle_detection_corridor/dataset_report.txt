@@ -1,0 +1,54 @@
+Corridor obstacle dataset report
+
+Classes kept: person, wheelchair, bed, iv_pole, chair, walker_crutch
+Classes DROPPED (fewer than 80 training boxes): trolley, door
+Degraded training copies added: 1604; background frames added: 0; own test frames: 0
+
+split            images    boxes                  
+train     images  6798  boxes  19116   per class: person=4963, wheelchair=2060, bed=9884, iv_pole=409, chair=298, walker_crutch=1502
+val       images   430  boxes    686   per class: person=110, wheelchair=188, bed=211, iv_pole=19, chair=35, walker_crutch=123
+test      images   411  boxes    779   per class: person=154, wheelchair=196, bed=267, iv_pole=32, chair=14, walker_crutch=116
+test_own  images     0  boxes      0   per class: person=0, wheelchair=0, bed=0, iv_pole=0, chair=0, walker_crutch=0
+
+Class name mapping used:
+  Hospital_v5i_yolov8 | Brankar -> DROPPED
+  Hospital_v5i_yolov8 | CT-SCAN -> DROPPED
+  Hospital_v5i_yolov8 | Defibrilator -> DROPPED
+  Hospital_v5i_yolov8 | Dialysis Machine -> DROPPED
+  Hospital_v5i_yolov8 | Glucometer -> DROPPED
+  Hospital_v5i_yolov8 | Hand Sanitizer -> DROPPED
+  Hospital_v5i_yolov8 | Hospital Bed -> bed
+  Hospital_v5i_yolov8 | Infusion Pole -> iv_pole
+  Hospital_v5i_yolov8 | Mask -> DROPPED
+  Hospital_v5i_yolov8 | Scale -> DROPPED
+  Hospital_v5i_yolov8 | Stetoskop -> DROPPED
+  Hospital_v5i_yolov8 | Tensimeter -> DROPPED
+  Hospital_v5i_yolov8 | Termometer -> DROPPED
+  Hospital_v5i_yolov8 | Wheel Chair -> wheelchair
+  Hospital_v5i_yolov8 | X-Ray -> DROPPED
+  Wheelchair_Detection_v7i_yolov8 | bicycle -> DROPPED
+  Wheelchair_Detection_v7i_yolov8 | person_cane -> walker_crutch
+  Wheelchair_Detection_v7i_yolov8 | person_crutches -> walker_crutch
+  Wheelchair_Detection_v7i_yolov8 | person_walking_frame -> walker_crutch
+  Wheelchair_Detection_v7i_yolov8 | person_wheelchair -> wheelchair
+  Wheelchair_Detection_v7i_yolov8 | stroller -> DROPPED
+  hospital_bed_v3i_yolov8 | bed -> bed
+  hospital_bed_v3i_yolov8 | danger -> DROPPED
+  hospital_bed_v3i_yolov8 | fall -> DROPPED
+  hospital_bed_v3i_yolov8 | lie -> DROPPED
+  hospital_bed_v3i_yolov8 | move -> DROPPED
+  hospital_bed_v3i_yolov8 | patient -> person
+  hospital_bed_v3i_yolov8 | person -> person
+  hospital_bed_v3i_yolov8 | sit -> DROPPED
+  hospital_bed_v3i_yolov8 | stand -> DROPPED
+  hospital_bed_v3i_yolov8 | walker -> walker_crutch
+  hospital_bed_v3i_yolov8 | wheelchair -> wheelchair
+  indoor_obstacles_v1i_yolov8 | Chair -> chair
+  indoor_obstacles_v1i_yolov8 | Desk -> DROPPED
+  indoor_obstacles_v1i_yolov8 | Door -> door
+  indoor_obstacles_v1i_yolov8 | Elevator -> DROPPED
+  indoor_obstacles_v1i_yolov8 | Low Obstacle -> DROPPED
+  indoor_obstacles_v1i_yolov8 | Wall -> DROPPED
+  indoor_obstacles_v1i_yolov8 | person -> person
+  indoor_obstacles_v1i_yolov8 | stairs -> DROPPED
+  indoor_obstacles_v1i_yolov8 | unknown obstacle -> DROPPED

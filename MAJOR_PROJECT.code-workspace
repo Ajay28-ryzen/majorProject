@@ -1,0 +1,149 @@
+{
+  "folders": [
+    { "name": "0_ROOT_guides_and_maps", "path": "." },
+    { "name": "1_TRAINED_MODELS", "path": "trained_models" },
+    { "name": "2_vitals_reading_A_B_C", "path": "vitals_monitor_reading" },
+    { "name": "3_corridor_obstacle_detector", "path": "obstacle_detection_corridor" },
+    { "name": "4_robot_design_CAD", "path": "design" },
+    { "name": "5_project_docs", "path": "project_docs" }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": false,
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "terminal.integrated.env.windows": {
+      "PATH": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo\\Scripts;${env:PATH}",
+      "VIRTUAL_ENV": "D:\\major project\\vitals_monitor_reading\\00_shared_environment\\venv_yolo"
+    },
+    "terminal.integrated.cwd": "D:\\major project",
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/venv_yolo": true,
+      "vitals_monitor_reading": true,
+      "obstacle_detection_corridor": true,
+      "trained_models": true,
+      "design": true,
+      "project_docs": true,
+      "datasets": true,
+      "sleeping_position_detection_PLANNED": true,
+      "_duplicates_and_leftovers_safe_to_delete": true
+    },
+    "files.watcherExclude": {
+      "**/venv_yolo/**": true,
+      "**/obstacle_dataset/**": true,
+      "**/_work/**": true,
+      "**/raw_datasets/**": true,
+      "**/train/**": true,
+      "**/val/**": true,
+      "**/valid/**": true,
+      "**/test*/**": true,
+      "**/val_acrop*/**": true,
+      "**/region_crops/**": true
+    },
+    "search.exclude": {
+      "**/venv_yolo": true,
+      "**/obstacle_dataset": true,
+      "**/_work": true,
+      "**/raw_datasets": true,
+      "**/train": true,
+      "**/val": true,
+      "**/val_acrop*": true,
+      "**/test*": true,
+      "**/*.zip": true,
+      "**/*.step": true,
+      "**/*.pt": true
+    }
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "A. Try ONE trained model (asks which, and on what)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:1_TRAINED_MODELS}/try_model.py",
+        "args": ["${input:modelKey}", "${input:source}"],
+        "cwd": "${workspaceFolder:1_TRAINED_MODELS}"
+      },
+      {
+        "name": "B. Inspect all trained models (classes, size, settings)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:1_TRAINED_MODELS}/inspect_all_models.py",
+        "cwd": "${workspaceFolder:1_TRAINED_MODELS}"
+      },
+      {
+        "name": "C. Whole vitals system (A+B+C) on the demo photos",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": ["images"],
+        "cwd": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "D. Whole vitals system on MY image or folder",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": ["images", "${input:imagePath}"],
+        "cwd": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "E. Whole vitals system: live webcam",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B/pipeline_ab.py",
+        "args": ["webcam"],
+        "cwd": "${workspaceFolder:2_vitals_reading_A_B_C}/04_pipeline_A_plus_B"
+      },
+      {
+        "name": "F. Obstacle detector: evaluate newest weights (test split)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:3_corridor_obstacle_detector}/evaluate_obstacle.py",
+        "cwd": "${workspaceFolder:3_corridor_obstacle_detector}"
+      },
+      {
+        "name": "G. Robot link: start the laptop vision server + dashboard",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:2_vitals_reading_A_B_C}/06_robot_link/vision_server.py",
+        "cwd": "${workspaceFolder:2_vitals_reading_A_B_C}/06_robot_link"
+      },
+      {
+        "name": "H. Inspect models (original script, with best scores)",
+        "type": "debugpy",
+        "request": "launch",
+        "console": "integratedTerminal",
+        "program": "${workspaceFolder:2_vitals_reading_A_B_C}/inspect_models.py",
+        "cwd": "${workspaceFolder:2_vitals_reading_A_B_C}"
+      }
+    ],
+    "inputs": [
+      {
+        "id": "modelKey",
+        "type": "pickString",
+        "description": "Which trained model?",
+        "options": ["A2", "A1", "B2", "B1", "OBS"],
+        "default": "A2"
+      },
+      {
+        "id": "source",
+        "type": "promptString",
+        "description": "Picture / folder / video path, 0 = webcam. Leave EMPTY to use the demo photos.",
+        "default": ""
+      },
+      { "id": "imagePath", "type": "promptString", "description": "Full path of an image or a folder of images" }
+    ]
+  },
+  "extensions": {
+    "recommendations": ["anthropic.claude-code", "ms-python.python", "ms-python.debugpy"]
+  }
+}

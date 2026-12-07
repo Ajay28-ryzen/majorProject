@@ -1,0 +1,24 @@
+item,mass_g,x,z,height_above_floor_mm,basis
+"bottom plate Al5052 3 mm, slotted",251.9,0,0,25.2,STEP area x density
+middle plate acrylic 3 mm,138.4,0,0,66.2,area x density
+upper plate acrylic 3 mm,138.4,0,0,107.2,area x density
+4 JGB37-520 motors with encoder,632,0,0,34.0,"158 g each [SUPPLIER TABLE, 144-170 g]"
+4 wheels + 6 mm hub couplers,228,0,0,34.0,45 g wheel + 12 g coupler [ASSUMED]
+4 motor saddles+caps (PETG),144.0,0,0,45.7,[ASSUMED 36 g each]
+6 hex standoffs,36,0,0,86.7,[ASSUMED]
+battery + holder + BMS,186,0,0,36.7,[DATASHEET 47 g/cell]
+Raspberry Pi 4 + fan,61,0,41,75.7,[DATASHEET]
+YDLIDAR X4,189,1,52,138.0,"[DATASHEET, verify]"
+"Nano, 2 TB6612, 1 XL4015 (5 V), IMU",40,0,-45,75.7,[DATASHEET] 6 V buck removed
+printed trays,42,0,-45,69.7,[ASSUMED]
+2 HC-SR04 + brackets,30,0,98,79.7,[DATASHEET]
+"switch, buzzer, LEDs",16,0,40,113.7,[ASSUMED]
+mast base clamp (PETG ~40% effective),39.9,0,-60.0,126.2,STEP volume x 0.40
+mast tube Al 30x2,308.8,0,-60.0,468.7,30 OD x 2 wall x 650
+mast top clamp (PETG ~40% effective),39.3,0,-60.0,796.2,STEP volume x 0.40
+"head: servos, camera, e-stop",110,0,-60.0,846.2,[DATASHEET]
+"wiring, fasteners",180,0,-20,78.7,[ASSUMED]
+"shell skirt (concept, scaled to 170x230)",800,0,0,78.7,[ASSUMED: 640 g x 1.25]
+shell tower + head + pod,640,0,-55,501.2,[ASSUMED 50% of 1.28 kg]
+steel ballast,930.0,0,71.5,43.7,"42x83x34 steel, 7.85 g/cm3"
+TOTAL,5180.7,0.0,1.9,160.1,

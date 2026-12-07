@@ -1,0 +1,52 @@
+{
+ "stats": {
+  "train_full": 675,
+  "train_acrop_added": 362,
+  "val_full": 101,
+  "val_acrop": 71,
+  "test_full": 98,
+  "test_acrop": 45,
+  "train_A_nomatch": 151,
+  "val_A_nomatch": 13,
+  "test_A_nomatch": 31
+ },
+ "class_counts": {
+  "train": {
+   "HR": 913,
+   "BP": 905,
+   "SPO2": 849,
+   "RESP": 613,
+   "PULSE": 247
+  },
+  "val": {
+   "BP": 86,
+   "SPO2": 99,
+   "HR": 92,
+   "PULSE": 26,
+   "RESP": 62
+  },
+  "val_acrop": {
+   "BP": 53,
+   "SPO2": 51,
+   "HR": 48,
+   "PULSE": 20,
+   "RESP": 25
+  },
+  "test": {
+   "HR": 89,
+   "SPO2": 88,
+   "BP": 81,
+   "PULSE": 32,
+   "RESP": 68
+  },
+  "test_acrop": {
+   "HR": 29,
+   "SPO2": 30,
+   "BP": 27,
+   "PULSE": 12,
+   "RESP": 20
+  }
+ },
+ "groups": 312,
+ "sources": 317
+}

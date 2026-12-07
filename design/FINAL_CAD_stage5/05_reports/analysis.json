@@ -1,0 +1,2159 @@
+{
+ "without_display": {
+  "mass_kg": 5.433,
+  "cg_x": -0.2,
+  "cg_z": -2.3,
+  "cg_h": 182.1,
+  "tip_deg": {
+   "forward": 23.0,
+   "rearward": 21.8,
+   "lateral": 35.2
+  },
+  "tip_acc": {
+   "forward": 4.17,
+   "rearward": 3.92,
+   "lateral": 6.92
+  },
+  "worst_deg": 21.8,
+  "worst_acc": 3.92
+ },
+ "with_display": {
+  "mass_kg": 5.713,
+  "cg_x": -0.1,
+  "cg_z": -3.4,
+  "cg_h": 207.6,
+  "tip_deg": {
+   "forward": 20.7,
+   "rearward": 19.0,
+   "lateral": 31.7
+  },
+  "tip_acc": {
+   "forward": 3.7,
+   "rearward": 3.38,
+   "lateral": 6.06
+  },
+  "worst_deg": 19.0,
+  "worst_acc": 3.38
+ },
+ "no_ballast": {
+  "mass_kg": 4.494,
+  "cg_x": -0.2,
+  "cg_z": -17.9,
+  "cg_h": 210.7,
+  "tip_deg": {
+   "forward": 23.8,
+   "rearward": 15.2,
+   "lateral": 31.3
+  },
+  "tip_acc": {
+   "forward": 4.33,
+   "rearward": 2.66,
+   "lateral": 5.97
+  },
+  "worst_deg": 15.2,
+  "worst_acc": 2.66
+ },
+ "mass_by_class_g": {
+  "shell (printed)": 1471,
+  "ballast": 940,
+  "motors + wheels": 872,
+  "electronics + other bought parts": 800,
+  "plates": 538,
+  "printed brackets / blocks": 363,
+  "mast tube": 308,
+  "optional display": 280,
+  "fasteners + inserts": 141
+ },
+ "items": [
+  {
+   "name": "Ballast centre block",
+   "g": 528.7,
+   "x": 0.0,
+   "h": 45.3,
+   "z": 43.0
+  },
+  {
+   "name": "Ballast front bar",
+   "g": 410.9,
+   "x": -0.0,
+   "h": 45.3,
+   "z": 110.0
+  },
+  {
+   "name": "Mast tube",
+   "g": 308.3,
+   "x": -0.0,
+   "h": 436.1,
+   "z": -60.0
+  },
+  {
+   "name": "7in HDMI display (OPTIONAL)",
+   "g": 280.0,
+   "x": 0.0,
+   "h": 703.5,
+   "z": -23.8
+  },
+  {
+   "name": "Bottom plate",
+   "g": 267.9,
+   "x": 0.0,
+   "h": 25.0,
+   "z": -0.2
+  },
+  {
+   "name": "Tower segment 3",
+   "g": 209.3,
+   "x": -0.0,
+   "h": 523.4,
+   "z": -58.3
+  },
+  {
+   "name": "Tower segment 2",
+   "g": 194.4,
+   "x": 0.0,
+   "h": 360.1,
+   "z": -59.0
+  },
+  {
+   "name": "YDLIDAR X4",
+   "g": 189.0,
+   "x": 0.0,
+   "h": 141.0,
+   "z": 62.0
+  },
+  {
+   "name": "Tower segment 1",
+   "g": 179.4,
+   "x": 0.0,
+   "h": 196.8,
+   "z": -59.6
+  },
+  {
+   "name": "Tower segment 4",
+   "g": 179.4,
+   "x": 0.0,
+   "h": 682.3,
+   "z": -66.9
+  },
+  {
+   "name": "Battery 3S 18650 holder + 3 cells",
+   "g": 166.0,
+   "x": -11.0,
+   "h": 36.5,
+   "z": -0.0
+  },
+  {
+   "name": "Motor JGB37-520 12V 110rpm encoder FL",
+   "g": 158.0,
+   "x": 57.4,
+   "h": 42.0,
+   "z": 75.0
+  },
+  {
+   "name": "Motor JGB37-520 12V 110rpm encoder FR",
+   "g": 158.0,
+   "x": -57.4,
+   "h": 42.0,
+   "z": 75.0
+  },
+  {
+   "name": "Motor JGB37-520 12V 110rpm encoder RL",
+   "g": 158.0,
+   "x": 57.4,
+   "h": 42.0,
+   "z": -75.0
+  },
+  {
+   "name": "Motor JGB37-520 12V 110rpm encoder RR",
+   "g": 158.0,
+   "x": -57.4,
+   "h": 42.0,
+   "z": -75.0
+  },
+  {
+   "name": "Middle plate",
+   "g": 135.3,
+   "x": -0.5,
+   "h": 67.0,
+   "z": 0.5
+  },
+  {
+   "name": "Upper plate",
+   "g": 134.9,
+   "x": -0.3,
+   "h": 110.0,
+   "z": -0.2
+  },
+  {
+   "name": "Wiring, connectors, heat-shrink, cable ties (not modelled)",
+   "g": 130.0,
+   "x": 0.0,
+   "h": 83.5,
+   "z": -20.0
+  },
+  {
+   "name": "Skirt + lid quadrant front-right",
+   "g": 101.1,
+   "x": -95.1,
+   "h": 83.2,
+   "z": 81.2
+  },
+  {
+   "name": "Skirt + lid quadrant front-left",
+   "g": 100.2,
+   "x": 95.5,
+   "h": 83.0,
+   "z": 81.6
+  },
+  {
+   "name": "Skirt + lid quadrant rear-right",
+   "g": 97.6,
+   "x": -96.4,
+   "h": 81.5,
+   "z": -83.5
+  },
+  {
+   "name": "Skirt + lid quadrant rear-left",
+   "g": 97.6,
+   "x": 96.4,
+   "h": 81.5,
+   "z": -83.5
+  },
+  {
+   "name": "Head mount (top clamp)",
+   "g": 86.2,
+   "x": -1.0,
+   "h": 758.3,
+   "z": -60.6
+  },
+  {
+   "name": "Mast base clamp",
+   "g": 76.7,
+   "x": 0.0,
+   "h": 121.9,
+   "z": -60.5
+  },
+  {
+   "name": "Wheel 70x40 FL",
+   "g": 60.0,
+   "x": 108.5,
+   "h": 35.0,
+   "z": 75.0
+  },
+  {
+   "name": "Wheel 70x40 FR",
+   "g": 60.0,
+   "x": -108.5,
+   "h": 35.0,
+   "z": 75.0
+  },
+  {
+   "name": "Wheel 70x40 RL",
+   "g": 60.0,
+   "x": 108.5,
+   "h": 35.0,
+   "z": -75.0
+  },
+  {
+   "name": "Wheel 70x40 RR",
+   "g": 60.0,
+   "x": -108.5,
+   "h": 35.0,
+   "z": -75.0
+  },
+  {
+   "name": "Bumper band",
+   "g": 59.4,
+   "x": 0.0,
+   "h": 41.5,
+   "z": 0.0
+  },
+  {
+   "name": "Head cap plate",
+   "g": 51.8,
+   "x": -1.1,
+   "h": 768.7,
+   "z": -58.0
+  },
+  {
+   "name": "Raspberry Pi 4 Model B 4GB",
+   "g": 46.0,
+   "x": -2.0,
+   "h": 82.3,
+   "z": 39.8
+  },
+  {
+   "name": "Camera pod",
+   "g": 41.1,
+   "x": -11.3,
+   "h": 822.6,
+   "z": -63.8
+  },
+  {
+   "name": "Pi heatsink + dual fan",
+   "g": 40.0,
+   "x": 10.0,
+   "h": 86.5,
+   "z": 49.2
+  },
+  {
+   "name": "Emergency stop 30 mm",
+   "g": 30.0,
+   "x": 65.0,
+   "h": 784.5,
+   "z": -60.0
+  },
+  {
+   "name": "Motor cap FL",
+   "g": 27.5,
+   "x": 62.7,
+   "h": 56.0,
+   "z": 75.0
+  },
+  {
+   "name": "Motor cap FR",
+   "g": 27.5,
+   "x": -62.7,
+   "h": 56.0,
+   "z": 75.0
+  },
+  {
+   "name": "Motor cap RL",
+   "g": 27.5,
+   "x": 62.7,
+   "h": 56.0,
+   "z": -75.1
+  },
+  {
+   "name": "Motor cap RR",
+   "g": 27.5,
+   "x": -62.7,
+   "h": 56.0,
+   "z": -75.1
+  },
+  {
+   "name": "WS2812B LED strip",
+   "g": 25.0,
+   "x": 0.0,
+   "h": 58.5,
+   "z": 0.0
+  },
+  {
+   "name": "Tower joint sleeve 3",
+   "g": 20.6,
+   "x": -0.0,
+   "h": 604.1,
+   "z": -58.0
+  },
+  {
+   "name": "Tower joint sleeve 2",
+   "g": 19.3,
+   "x": -0.0,
+   "h": 440.8,
+   "z": -58.6
+  },
+  {
+   "name": "Tower rib 3",
+   "g": 18.7,
+   "x": -0.0,
+   "h": 604.1,
+   "z": -59.5
+  },
+  {
+   "name": "Tower rib 2",
+   "g": 17.9,
+   "x": -0.0,
+   "h": 440.7,
+   "z": -59.6
+  },
+  {
+   "name": "Tower joint sleeve 1",
+   "g": 17.8,
+   "x": -0.0,
+   "h": 277.4,
+   "z": -59.3
+  },
+  {
+   "name": "Tower rib 1",
+   "g": 17.1,
+   "x": -0.0,
+   "h": 277.4,
+   "z": -59.8
+  },
+  {
+   "name": "LED diffuser ring",
+   "g": 15.6,
+   "x": -0.0,
+   "h": 58.5,
+   "z": 0.0
+  },
+  {
+   "name": "XL4015 5V",
+   "g": 15.0,
+   "x": -40.0,
+   "h": 79.4,
+   "z": -6.4
+  },
+  {
+   "name": "USB camera 1080p (low-light)",
+   "g": 15.0,
+   "x": 0.0,
+   "h": 830.0,
+   "z": -60.0
+  },
+  {
+   "name": "Power board (fuse + XT60)",
+   "g": 14.0,
+   "x": -0.5,
+   "h": 80.5,
+   "z": -101.0
+  },
+  {
+   "name": "Motor saddle FL",
+   "g": 13.6,
+   "x": 62.8,
+   "h": 33.5,
+   "z": 75.0
+  },
+  {
+   "name": "Motor saddle FR",
+   "g": 13.6,
+   "x": -62.8,
+   "h": 33.5,
+   "z": 75.0
+  },
+  {
+   "name": "Motor saddle RL",
+   "g": 13.6,
+   "x": 62.8,
+   "h": 33.5,
+   "z": -75.0
+  },
+  {
+   "name": "Motor saddle RR",
+   "g": 13.6,
+   "x": -62.8,
+   "h": 33.5,
+   "z": -75.0
+  },
+  {
+   "name": "Pan servo MG90S",
+   "g": 13.4,
+   "x": 11.4,
+   "h": 787.1,
+   "z": -60.0
+  },
+  {
+   "name": "Tilt servo MG90S",
+   "g": 13.4,
+   "x": -34.9,
+   "h": 818.6,
+   "z": -60.0
+  },
+  {
+   "name": "Pan-tilt bracket",
+   "g": 11.8,
+   "x": -1.0,
+   "h": 817.1,
+   "z": -60.0
+  },
+  {
+   "name": "Pan servo cover",
+   "g": 11.8,
+   "x": 3.5,
+   "h": 784.0,
+   "z": -60.0
+  },
+  {
+   "name": "BMS 3S 20A",
+   "g": 10.0,
+   "x": 0.0,
+   "h": 49.5,
+   "z": 0.0
+  },
+  {
+   "name": "Ultrasonic HC-SR04 right",
+   "g": 9.0,
+   "x": -32.0,
+   "h": 81.0,
+   "z": 104.3
+  },
+  {
+   "name": "Ultrasonic HC-SR04 left",
+   "g": 9.0,
+   "x": 32.0,
+   "h": 81.0,
+   "z": 104.3
+  },
+  {
+   "name": "Arduino Nano",
+   "g": 7.0,
+   "x": 39.3,
+   "h": 76.3,
+   "z": -5.0
+  },
+  {
+   "name": "Master switch KCD1 rocker",
+   "g": 6.0,
+   "x": 60.0,
+   "h": 100.2,
+   "z": 40.0
+  },
+  {
+   "name": "Pan servo cradle",
+   "g": 5.0,
+   "x": 4.4,
+   "h": 775.2,
+   "z": -60.0
+  },
+  {
+   "name": "Skirt brace 1",
+   "g": 4.8,
+   "x": -79.0,
+   "h": 40.2,
+   "z": -117.7
+  },
+  {
+   "name": "Skirt brace 2",
+   "g": 4.8,
+   "x": -79.0,
+   "h": 40.2,
+   "z": 117.7
+  },
+  {
+   "name": "Skirt brace 3",
+   "g": 4.8,
+   "x": 79.0,
+   "h": 40.2,
+   "z": -117.7
+  },
+  {
+   "name": "Skirt brace 4",
+   "g": 4.8,
+   "x": 79.0,
+   "h": 40.2,
+   "z": 117.7
+  },
+  {
+   "name": "Standoff M3x40 hex 1",
+   "g": 4.5,
+   "x": -78.0,
+   "h": 88.5,
+   "z": -30.0
+  },
+  {
+   "name": "Standoff M3x40 hex 2",
+   "g": 4.5,
+   "x": -78.0,
+   "h": 88.5,
+   "z": -108.0
+  },
+  {
+   "name": "Standoff M3x40 hex 3",
+   "g": 4.5,
+   "x": -78.0,
+   "h": 88.5,
+   "z": 30.0
+  },
+  {
+   "name": "Standoff M3x40 hex 4",
+   "g": 4.5,
+   "x": -78.0,
+   "h": 88.5,
+   "z": 108.0
+  },
+  {
+   "name": "Standoff M3x40 hex 5",
+   "g": 4.5,
+   "x": 78.0,
+   "h": 88.5,
+   "z": -30.0
+  },
+  {
+   "name": "Standoff M3x40 hex 6",
+   "g": 4.5,
+   "x": 78.0,
+   "h": 88.5,
+   "z": -108.0
+  },
+  {
+   "name": "Standoff M3x40 hex 7",
+   "g": 4.5,
+   "x": 78.0,
+   "h": 88.5,
+   "z": 30.0
+  },
+  {
+   "name": "Standoff M3x40 hex 8",
+   "g": 4.5,
+   "x": 78.0,
+   "h": 88.5,
+   "z": 108.0
+  },
+  {
+   "name": "Ultrasonic bracket right",
+   "g": 4.1,
+   "x": -32.0,
+   "h": 73.0,
+   "z": 102.4
+  },
+  {
+   "name": "Ultrasonic bracket left",
+   "g": 4.1,
+   "x": 32.0,
+   "h": 73.0,
+   "z": 102.4
+  },
+  {
+   "name": "DC charge jack 5.5x2.1",
+   "g": 4.0,
+   "x": 60.0,
+   "h": 101.8,
+   "z": 80.0
+  },
+  {
+   "name": "Screw M4x20 SHCS base pinch",
+   "g": 3.1,
+   "x": 3.3,
+   "h": 133.5,
+   "z": -88.0
+  },
+  {
+   "name": "Screw M4x20 SHCS head pinch",
+   "g": 3.1,
+   "x": 3.3,
+   "h": 746.5,
+   "z": -88.0
+  },
+  {
+   "name": "TB6612 right motors",
+   "g": 3.0,
+   "x": -40.0,
+   "h": 76.3,
+   "z": -75.0
+  },
+  {
+   "name": "TB6612 left motors",
+   "g": 3.0,
+   "x": 40.0,
+   "h": 76.3,
+   "z": -75.0
+  },
+  {
+   "name": "IMU MPU6050",
+   "g": 3.0,
+   "x": 0.0,
+   "h": 76.3,
+   "z": -40.0
+  },
+  {
+   "name": "Buzzer 12 mm",
+   "g": 3.0,
+   "x": -60.0,
+   "h": 116.3,
+   "z": 82.0
+  },
+  {
+   "name": "Screw M4x16 SHCS mast base 1",
+   "g": 2.7,
+   "x": -42.0,
+   "h": 115.6,
+   "z": -90.0
+  },
+  {
+   "name": "Screw M4x16 SHCS mast base 2",
+   "g": 2.7,
+   "x": -42.0,
+   "h": 115.6,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M4x16 SHCS mast base 3",
+   "g": 2.7,
+   "x": 42.0,
+   "h": 115.6,
+   "z": -90.0
+  },
+  {
+   "name": "Screw M4x16 SHCS mast base 4",
+   "g": 2.7,
+   "x": 42.0,
+   "h": 115.6,
+   "z": -30.0
+  },
+  {
+   "name": "Tray XL4015 5V",
+   "g": 2.3,
+   "x": -40.0,
+   "h": 69.6,
+   "z": -5.0
+  },
+  {
+   "name": "Status LED 1",
+   "g": 2.0,
+   "x": -60.0,
+   "h": 110.2,
+   "z": 62.0
+  },
+  {
+   "name": "Status LED 2",
+   "g": 2.0,
+   "x": -60.0,
+   "h": 110.2,
+   "z": 48.0
+  },
+  {
+   "name": "Status LED 3",
+   "g": 2.0,
+   "x": -60.0,
+   "h": 110.2,
+   "z": 34.0
+  },
+  {
+   "name": "Camera pod window",
+   "g": 2.0,
+   "x": 0.0,
+   "h": 830.0,
+   "z": -43.1
+  },
+  {
+   "name": "Screw M3x30 CSK battery 1",
+   "g": 1.8,
+   "x": -35.7,
+   "h": 37.9,
+   "z": -20.0
+  },
+  {
+   "name": "Screw M3x30 CSK battery 2",
+   "g": 1.8,
+   "x": -35.7,
+   "h": 37.9,
+   "z": 20.0
+  },
+  {
+   "name": "Screw M3x30 CSK battery 3",
+   "g": 1.8,
+   "x": 35.7,
+   "h": 37.9,
+   "z": -20.0
+  },
+  {
+   "name": "Screw M3x30 CSK battery 4",
+   "g": 1.8,
+   "x": 35.7,
+   "h": 37.9,
+   "z": 20.0
+  },
+  {
+   "name": "Tray Arduino Nano",
+   "g": 1.8,
+   "x": 40.1,
+   "h": 69.7,
+   "z": -5.0
+  },
+  {
+   "name": "Tray Power board",
+   "g": 1.6,
+   "x": 0.3,
+   "h": 69.6,
+   "z": -101.0
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FL1",
+   "g": 1.5,
+   "x": 45.0,
+   "h": 35.4,
+   "z": 51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FL2",
+   "g": 1.5,
+   "x": 45.0,
+   "h": 35.4,
+   "z": 98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FL3",
+   "g": 1.5,
+   "x": 76.0,
+   "h": 35.4,
+   "z": 51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FL4",
+   "g": 1.5,
+   "x": 76.0,
+   "h": 35.4,
+   "z": 98.8
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FR1",
+   "g": 1.5,
+   "x": -45.0,
+   "h": 35.4,
+   "z": 51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FR2",
+   "g": 1.5,
+   "x": -45.0,
+   "h": 35.4,
+   "z": 98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FR3",
+   "g": 1.5,
+   "x": -76.0,
+   "h": 35.4,
+   "z": 51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp FR4",
+   "g": 1.5,
+   "x": -76.0,
+   "h": 35.4,
+   "z": 98.8
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RL1",
+   "g": 1.5,
+   "x": 45.0,
+   "h": 35.4,
+   "z": -98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RL2",
+   "g": 1.5,
+   "x": 45.0,
+   "h": 35.4,
+   "z": -51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RL3",
+   "g": 1.5,
+   "x": 76.0,
+   "h": 35.4,
+   "z": -98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RL4",
+   "g": 1.5,
+   "x": 76.0,
+   "h": 35.4,
+   "z": -51.2
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RR1",
+   "g": 1.5,
+   "x": -45.0,
+   "h": 35.4,
+   "z": -98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RR2",
+   "g": 1.5,
+   "x": -45.0,
+   "h": 35.4,
+   "z": -51.1
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RR3",
+   "g": 1.5,
+   "x": -76.0,
+   "h": 35.4,
+   "z": -98.9
+  },
+  {
+   "name": "Screw M3x25 CSK clamp RR4",
+   "g": 1.5,
+   "x": -76.0,
+   "h": 35.4,
+   "z": -51.2
+  },
+  {
+   "name": "Screw M4x12 CSK ballast front bar 1",
+   "g": 1.4,
+   "x": -50.0,
+   "h": 28.7,
+   "z": 110.0
+  },
+  {
+   "name": "Screw M4x12 CSK ballast front bar 2",
+   "g": 1.4,
+   "x": 50.0,
+   "h": 28.7,
+   "z": 110.0
+  },
+  {
+   "name": "Screw M4x12 CSK ballast centre block 1",
+   "g": 1.4,
+   "x": -25.0,
+   "h": 28.7,
+   "z": 43.0
+  },
+  {
+   "name": "Screw M4x12 CSK ballast centre block 2",
+   "g": 1.4,
+   "x": 25.0,
+   "h": 28.7,
+   "z": 43.0
+  },
+  {
+   "name": "Tray TB6612 right motors",
+   "g": 1.3,
+   "x": -40.0,
+   "h": 69.9,
+   "z": -75.0
+  },
+  {
+   "name": "Tray TB6612 left motors",
+   "g": 1.3,
+   "x": 40.0,
+   "h": 69.9,
+   "z": -75.0
+  },
+  {
+   "name": "Nut M4 nylock mast base 1",
+   "g": 1.2,
+   "x": -42.0,
+   "h": 106.0,
+   "z": -90.0
+  },
+  {
+   "name": "Nut M4 nylock mast base 2",
+   "g": 1.2,
+   "x": -42.0,
+   "h": 106.0,
+   "z": -30.0
+  },
+  {
+   "name": "Nut M4 nylock mast base 3",
+   "g": 1.2,
+   "x": 42.0,
+   "h": 106.0,
+   "z": -90.0
+  },
+  {
+   "name": "Nut M4 nylock mast base 4",
+   "g": 1.2,
+   "x": 42.0,
+   "h": 106.0,
+   "z": -30.0
+  },
+  {
+   "name": "Nut M4 nylock base pinch",
+   "g": 1.2,
+   "x": -11.5,
+   "h": 133.5,
+   "z": -88.0
+  },
+  {
+   "name": "Nut M4 nylock head pinch",
+   "g": 1.2,
+   "x": -11.5,
+   "h": 746.5,
+   "z": -88.0
+  },
+  {
+   "name": "Tray IMU MPU6050",
+   "g": 1.1,
+   "x": -0.0,
+   "h": 69.9,
+   "z": -40.0
+  },
+  {
+   "name": "BMS foam pads",
+   "g": 1.0,
+   "x": 0.0,
+   "h": 47.0,
+   "z": 0.0
+  },
+  {
+   "name": "Screw M3x10 pivot",
+   "g": 1.0,
+   "x": 24.6,
+   "h": 830.0,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M3x10 pan deck tie FL",
+   "g": 0.9,
+   "x": 62.0,
+   "h": 65.8,
+   "z": 51.0
+  },
+  {
+   "name": "Screw M3x10 pan deck tie FR",
+   "g": 0.9,
+   "x": -62.0,
+   "h": 65.8,
+   "z": 51.0
+  },
+  {
+   "name": "Screw M3x10 pan deck tie RL",
+   "g": 0.9,
+   "x": 62.0,
+   "h": 65.8,
+   "z": -51.0
+  },
+  {
+   "name": "Screw M3x10 pan deck tie RR",
+   "g": 0.9,
+   "x": -62.0,
+   "h": 65.8,
+   "z": -51.0
+  },
+  {
+   "name": "Screw M3x8 pan tray TB6612 right motors 1",
+   "g": 0.8,
+   "x": -56.7,
+   "h": 69.2,
+   "z": -75.0
+  },
+  {
+   "name": "Screw M3x8 pan tray TB6612 right motors 2",
+   "g": 0.8,
+   "x": -23.2,
+   "h": 69.2,
+   "z": -75.0
+  },
+  {
+   "name": "Screw M3x8 pan tray TB6612 left motors 1",
+   "g": 0.8,
+   "x": 23.2,
+   "h": 69.2,
+   "z": -75.0
+  },
+  {
+   "name": "Screw M3x8 pan tray TB6612 left motors 2",
+   "g": 0.8,
+   "x": 56.7,
+   "h": 69.2,
+   "z": -75.0
+  },
+  {
+   "name": "Screw M3x8 pan tray XL4015 5V 1",
+   "g": 0.8,
+   "x": -72.0,
+   "h": 69.2,
+   "z": -5.0
+  },
+  {
+   "name": "Screw M3x8 pan tray XL4015 5V 2",
+   "g": 0.8,
+   "x": -8.0,
+   "h": 69.2,
+   "z": -5.0
+  },
+  {
+   "name": "Screw M3x8 pan tray Arduino Nano 1",
+   "g": 0.8,
+   "x": 11.9,
+   "h": 69.2,
+   "z": -5.0
+  },
+  {
+   "name": "Screw M3x8 pan tray Arduino Nano 2",
+   "g": 0.8,
+   "x": 68.1,
+   "h": 69.2,
+   "z": -5.0
+  },
+  {
+   "name": "Screw M3x8 pan tray IMU MPU6050 1",
+   "g": 0.8,
+   "x": -17.1,
+   "h": 69.2,
+   "z": -40.0
+  },
+  {
+   "name": "Screw M3x8 pan tray IMU MPU6050 2",
+   "g": 0.8,
+   "x": 17.1,
+   "h": 69.2,
+   "z": -40.0
+  },
+  {
+   "name": "Screw M3x8 pan tray Power board 1",
+   "g": 0.8,
+   "x": -28.0,
+   "h": 69.2,
+   "z": -101.0
+  },
+  {
+   "name": "Screw M3x8 pan tray Power board 2",
+   "g": 0.8,
+   "x": 28.0,
+   "h": 69.2,
+   "z": -101.0
+  },
+  {
+   "name": "Standoff M2.5x6 Pi 1",
+   "g": 0.8,
+   "x": -19.0,
+   "h": 71.5,
+   "z": 16.5
+  },
+  {
+   "name": "Standoff M2.5x6 Pi 2",
+   "g": 0.8,
+   "x": 39.0,
+   "h": 71.5,
+   "z": 16.5
+  },
+  {
+   "name": "Standoff M2.5x6 Pi 3",
+   "g": 0.8,
+   "x": -19.0,
+   "h": 71.5,
+   "z": 65.5
+  },
+  {
+   "name": "Standoff M2.5x6 Pi 4",
+   "g": 0.8,
+   "x": 39.0,
+   "h": 71.5,
+   "z": 65.5
+  },
+  {
+   "name": "Screw M3x8 pan US right 1",
+   "g": 0.8,
+   "x": -59.0,
+   "h": 69.2,
+   "z": 97.0
+  },
+  {
+   "name": "Screw M3x8 pan US right 2",
+   "g": 0.8,
+   "x": -5.0,
+   "h": 69.2,
+   "z": 97.0
+  },
+  {
+   "name": "Screw M3x8 pan US left 1",
+   "g": 0.8,
+   "x": 5.0,
+   "h": 69.2,
+   "z": 97.0
+  },
+  {
+   "name": "Screw M3x8 pan US left 2",
+   "g": 0.8,
+   "x": 59.0,
+   "h": 69.2,
+   "z": 97.0
+  },
+  {
+   "name": "Camera pivot block",
+   "g": 0.8,
+   "x": 19.4,
+   "h": 830.0,
+   "z": -61.7
+  },
+  {
+   "name": "Camera clamp",
+   "g": 0.8,
+   "x": -19.4,
+   "h": 818.7,
+   "z": -61.8
+  },
+  {
+   "name": "Screw M3x8 button standoff low 1",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 67.9,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 1",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 109.1,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 2",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 67.9,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 2",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 109.1,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 3",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 67.9,
+   "z": 30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 3",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 109.1,
+   "z": 30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 4",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 67.9,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 4",
+   "g": 0.7,
+   "x": -78.0,
+   "h": 109.1,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 5",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 67.9,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 5",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 109.1,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 6",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 67.9,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 6",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 109.1,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 7",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 67.9,
+   "z": 30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 7",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 109.1,
+   "z": 30.0
+  },
+  {
+   "name": "Screw M3x8 button standoff low 8",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 67.9,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x8 button standoff top 8",
+   "g": 0.7,
+   "x": 78.0,
+   "h": 109.1,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x8 button brace skirt 1",
+   "g": 0.7,
+   "x": -79.0,
+   "h": 67.5,
+   "z": -125.1
+  },
+  {
+   "name": "Screw M3x8 button brace skirt 2",
+   "g": 0.7,
+   "x": -79.0,
+   "h": 67.5,
+   "z": 125.1
+  },
+  {
+   "name": "Screw M3x8 button brace skirt 3",
+   "g": 0.7,
+   "x": 79.0,
+   "h": 67.5,
+   "z": -125.1
+  },
+  {
+   "name": "Screw M3x8 button brace skirt 4",
+   "g": 0.7,
+   "x": 79.0,
+   "h": 67.5,
+   "z": 125.1
+  },
+  {
+   "name": "Screw M3x6 button face FL30",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 49.8,
+   "z": 88.4
+  },
+  {
+   "name": "Screw M3x6 button face FL150",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 49.8,
+   "z": 61.6
+  },
+  {
+   "name": "Screw M3x6 button face FL210",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 34.2,
+   "z": 61.6
+  },
+  {
+   "name": "Screw M3x6 button face FL330",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 34.2,
+   "z": 88.4
+  },
+  {
+   "name": "Screw M3x6 button face FR30",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 49.8,
+   "z": 88.4
+  },
+  {
+   "name": "Screw M3x6 button face FR150",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 49.8,
+   "z": 61.6
+  },
+  {
+   "name": "Screw M3x6 button face FR210",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 34.2,
+   "z": 61.6
+  },
+  {
+   "name": "Screw M3x6 button face FR330",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 34.2,
+   "z": 88.4
+  },
+  {
+   "name": "Screw M3x6 button face RL30",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 49.8,
+   "z": -61.6
+  },
+  {
+   "name": "Screw M3x6 button face RL150",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 49.8,
+   "z": -88.4
+  },
+  {
+   "name": "Screw M3x6 button face RL210",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 34.2,
+   "z": -88.4
+  },
+  {
+   "name": "Screw M3x6 button face RL330",
+   "g": 0.6,
+   "x": 83.5,
+   "h": 34.2,
+   "z": -61.6
+  },
+  {
+   "name": "Screw M3x6 button face RR30",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 49.8,
+   "z": -61.6
+  },
+  {
+   "name": "Screw M3x6 button face RR150",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 49.8,
+   "z": -88.4
+  },
+  {
+   "name": "Screw M3x6 button face RR210",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 34.2,
+   "z": -88.4
+  },
+  {
+   "name": "Screw M3x6 button face RR330",
+   "g": 0.6,
+   "x": -83.5,
+   "h": 34.2,
+   "z": -61.6
+  },
+  {
+   "name": "Nut M3 nylock battery 1",
+   "g": 0.6,
+   "x": -35.6,
+   "h": 48.5,
+   "z": -20.0
+  },
+  {
+   "name": "Nut M3 nylock battery 2",
+   "g": 0.6,
+   "x": -35.6,
+   "h": 48.5,
+   "z": 20.0
+  },
+  {
+   "name": "Nut M3 nylock battery 3",
+   "g": 0.6,
+   "x": 35.7,
+   "h": 48.5,
+   "z": -20.0
+  },
+  {
+   "name": "Nut M3 nylock battery 4",
+   "g": 0.6,
+   "x": 35.7,
+   "h": 48.5,
+   "z": 20.0
+  },
+  {
+   "name": "Screw M2.5x8 pan lidar 1",
+   "g": 0.6,
+   "x": -31.0,
+   "h": 110.5,
+   "z": 99.2
+  },
+  {
+   "name": "Screw M2.5x8 pan lidar 2",
+   "g": 0.6,
+   "x": 31.0,
+   "h": 110.5,
+   "z": 99.2
+  },
+  {
+   "name": "Screw M2.5x8 pan lidar 3",
+   "g": 0.6,
+   "x": -25.0,
+   "h": 110.5,
+   "z": 42.2
+  },
+  {
+   "name": "Screw M2.5x8 pan lidar 4",
+   "g": 0.6,
+   "x": 25.0,
+   "h": 110.5,
+   "z": 42.2
+  },
+  {
+   "name": "Screw M3x10 CSK cradle 1",
+   "g": 0.6,
+   "x": -18.5,
+   "h": 768.5,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M3x10 CSK cradle 2",
+   "g": 0.6,
+   "x": 28.0,
+   "h": 768.5,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M3x10 CSK lid 1",
+   "g": 0.6,
+   "x": -60.0,
+   "h": 109.5,
+   "z": -108.0
+  },
+  {
+   "name": "Nut M3 nylock lid 1",
+   "g": 0.6,
+   "x": -60.0,
+   "h": 106.5,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x10 CSK lid 2",
+   "g": 0.6,
+   "x": -60.0,
+   "h": 109.5,
+   "z": 108.0
+  },
+  {
+   "name": "Nut M3 nylock lid 2",
+   "g": 0.6,
+   "x": -60.0,
+   "h": 106.5,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x10 CSK lid 3",
+   "g": 0.6,
+   "x": 60.0,
+   "h": 109.5,
+   "z": -108.0
+  },
+  {
+   "name": "Nut M3 nylock lid 3",
+   "g": 0.6,
+   "x": 60.0,
+   "h": 106.5,
+   "z": -108.0
+  },
+  {
+   "name": "Screw M3x10 CSK lid 4",
+   "g": 0.6,
+   "x": 60.0,
+   "h": 109.5,
+   "z": 108.0
+  },
+  {
+   "name": "Nut M3 nylock lid 4",
+   "g": 0.6,
+   "x": 60.0,
+   "h": 106.5,
+   "z": 108.0
+  },
+  {
+   "name": "Screw M3x10 CSK brace plate 1",
+   "g": 0.6,
+   "x": -79.0,
+   "h": 28.0,
+   "z": -110.0
+  },
+  {
+   "name": "Screw M3x10 CSK brace plate 2",
+   "g": 0.6,
+   "x": -79.0,
+   "h": 28.0,
+   "z": 110.0
+  },
+  {
+   "name": "Screw M3x10 CSK brace plate 3",
+   "g": 0.6,
+   "x": 79.0,
+   "h": 28.0,
+   "z": -110.0
+  },
+  {
+   "name": "Screw M3x10 CSK brace plate 4",
+   "g": 0.6,
+   "x": 79.0,
+   "h": 28.0,
+   "z": 110.0
+  },
+  {
+   "name": "Screw M2.5x6 pan bracket hub",
+   "g": 0.5,
+   "x": -0.0,
+   "h": 803.2,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M3x8 CSK cap 1",
+   "g": 0.5,
+   "x": -72.0,
+   "h": 766.5,
+   "z": -90.0
+  },
+  {
+   "name": "Screw M3x8 CSK cap 2",
+   "g": 0.5,
+   "x": -72.0,
+   "h": 766.5,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M3x8 CSK cap 3",
+   "g": 0.5,
+   "x": 72.0,
+   "h": 766.5,
+   "z": -90.0
+  },
+  {
+   "name": "Screw M3x8 CSK cap 4",
+   "g": 0.5,
+   "x": 72.0,
+   "h": 766.5,
+   "z": -30.0
+  },
+  {
+   "name": "Nut M3 tray TB6612 right motors 1",
+   "g": 0.4,
+   "x": -56.8,
+   "h": 64.3,
+   "z": -75.0
+  },
+  {
+   "name": "Nut M3 tray TB6612 right motors 2",
+   "g": 0.4,
+   "x": -23.2,
+   "h": 64.3,
+   "z": -75.0
+  },
+  {
+   "name": "Nut M3 tray TB6612 left motors 1",
+   "g": 0.4,
+   "x": 23.3,
+   "h": 64.3,
+   "z": -75.0
+  },
+  {
+   "name": "Nut M3 tray TB6612 left motors 2",
+   "g": 0.4,
+   "x": 56.8,
+   "h": 64.3,
+   "z": -75.0
+  },
+  {
+   "name": "Nut M3 tray XL4015 5V 1",
+   "g": 0.4,
+   "x": -72.0,
+   "h": 64.3,
+   "z": -5.0
+  },
+  {
+   "name": "Nut M3 tray XL4015 5V 2",
+   "g": 0.4,
+   "x": -8.0,
+   "h": 64.3,
+   "z": -5.0
+  },
+  {
+   "name": "Nut M3 tray Arduino Nano 1",
+   "g": 0.4,
+   "x": 11.9,
+   "h": 64.3,
+   "z": -5.0
+  },
+  {
+   "name": "Nut M3 tray Arduino Nano 2",
+   "g": 0.4,
+   "x": 68.1,
+   "h": 64.3,
+   "z": -5.0
+  },
+  {
+   "name": "Nut M3 tray IMU MPU6050 1",
+   "g": 0.4,
+   "x": -17.1,
+   "h": 64.3,
+   "z": -40.0
+  },
+  {
+   "name": "Nut M3 tray IMU MPU6050 2",
+   "g": 0.4,
+   "x": 17.1,
+   "h": 64.3,
+   "z": -40.0
+  },
+  {
+   "name": "Nut M3 tray Power board 1",
+   "g": 0.4,
+   "x": -28.0,
+   "h": 64.3,
+   "z": -101.0
+  },
+  {
+   "name": "Nut M3 tray Power board 2",
+   "g": 0.4,
+   "x": 28.0,
+   "h": 64.3,
+   "z": -101.0
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi low 1",
+   "g": 0.4,
+   "x": -19.0,
+   "h": 66.2,
+   "z": 16.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi top 1",
+   "g": 0.4,
+   "x": -19.0,
+   "h": 75.4,
+   "z": 16.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi low 2",
+   "g": 0.4,
+   "x": 39.0,
+   "h": 66.2,
+   "z": 16.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi top 2",
+   "g": 0.4,
+   "x": 39.0,
+   "h": 75.4,
+   "z": 16.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi low 3",
+   "g": 0.4,
+   "x": -19.0,
+   "h": 66.2,
+   "z": 65.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi top 3",
+   "g": 0.4,
+   "x": -19.0,
+   "h": 75.4,
+   "z": 65.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi low 4",
+   "g": 0.4,
+   "x": 39.0,
+   "h": 66.2,
+   "z": 65.5
+  },
+  {
+   "name": "Screw M2.5x5 pan Pi top 4",
+   "g": 0.4,
+   "x": 39.0,
+   "h": 75.4,
+   "z": 65.5
+  },
+  {
+   "name": "Nut M3 US right 1",
+   "g": 0.4,
+   "x": -59.0,
+   "h": 64.3,
+   "z": 97.0
+  },
+  {
+   "name": "Nut M3 US right 2",
+   "g": 0.4,
+   "x": -5.0,
+   "h": 64.3,
+   "z": 97.0
+  },
+  {
+   "name": "Nut M3 US left 1",
+   "g": 0.4,
+   "x": 5.0,
+   "h": 64.3,
+   "z": 97.0
+  },
+  {
+   "name": "Nut M3 US left 2",
+   "g": 0.4,
+   "x": 59.0,
+   "h": 64.3,
+   "z": 97.0
+  },
+  {
+   "name": "Insert M3 clamp FL1",
+   "g": 0.3,
+   "x": 45.0,
+   "h": 44.8,
+   "z": 51.1
+  },
+  {
+   "name": "Insert M3 clamp FL2",
+   "g": 0.3,
+   "x": 45.0,
+   "h": 44.8,
+   "z": 98.8
+  },
+  {
+   "name": "Insert M3 clamp FL3",
+   "g": 0.3,
+   "x": 76.0,
+   "h": 44.8,
+   "z": 51.1
+  },
+  {
+   "name": "Insert M3 clamp FL4",
+   "g": 0.3,
+   "x": 76.0,
+   "h": 44.8,
+   "z": 98.8
+  },
+  {
+   "name": "Insert M3 deck tie FL",
+   "g": 0.3,
+   "x": 62.0,
+   "h": 62.7,
+   "z": 51.0
+  },
+  {
+   "name": "Insert M3 clamp FR1",
+   "g": 0.3,
+   "x": -45.0,
+   "h": 44.8,
+   "z": 51.1
+  },
+  {
+   "name": "Insert M3 clamp FR2",
+   "g": 0.3,
+   "x": -45.0,
+   "h": 44.8,
+   "z": 98.8
+  },
+  {
+   "name": "Insert M3 clamp FR3",
+   "g": 0.3,
+   "x": -76.0,
+   "h": 44.8,
+   "z": 51.1
+  },
+  {
+   "name": "Insert M3 clamp FR4",
+   "g": 0.3,
+   "x": -76.0,
+   "h": 44.8,
+   "z": 98.8
+  },
+  {
+   "name": "Insert M3 deck tie FR",
+   "g": 0.3,
+   "x": -62.0,
+   "h": 62.7,
+   "z": 51.0
+  },
+  {
+   "name": "Insert M3 clamp RL1",
+   "g": 0.3,
+   "x": 45.0,
+   "h": 44.8,
+   "z": -98.8
+  },
+  {
+   "name": "Insert M3 clamp RL2",
+   "g": 0.3,
+   "x": 45.0,
+   "h": 44.8,
+   "z": -51.1
+  },
+  {
+   "name": "Insert M3 clamp RL3",
+   "g": 0.3,
+   "x": 76.0,
+   "h": 44.8,
+   "z": -98.8
+  },
+  {
+   "name": "Insert M3 clamp RL4",
+   "g": 0.3,
+   "x": 76.0,
+   "h": 44.8,
+   "z": -51.2
+  },
+  {
+   "name": "Insert M3 deck tie RL",
+   "g": 0.3,
+   "x": 62.0,
+   "h": 62.7,
+   "z": -51.0
+  },
+  {
+   "name": "Insert M3 clamp RR1",
+   "g": 0.3,
+   "x": -45.0,
+   "h": 44.8,
+   "z": -98.8
+  },
+  {
+   "name": "Insert M3 clamp RR2",
+   "g": 0.3,
+   "x": -45.0,
+   "h": 44.8,
+   "z": -51.1
+  },
+  {
+   "name": "Insert M3 clamp RR3",
+   "g": 0.3,
+   "x": -76.0,
+   "h": 44.8,
+   "z": -98.8
+  },
+  {
+   "name": "Insert M3 clamp RR4",
+   "g": 0.3,
+   "x": -76.0,
+   "h": 44.8,
+   "z": -51.2
+  },
+  {
+   "name": "Insert M3 deck tie RR",
+   "g": 0.3,
+   "x": -62.0,
+   "h": 62.7,
+   "z": -51.0
+  },
+  {
+   "name": "Washer M4 mast base 1",
+   "g": 0.3,
+   "x": -42.0,
+   "h": 108.1,
+   "z": -90.0
+  },
+  {
+   "name": "Washer M4 mast base 2",
+   "g": 0.3,
+   "x": -42.0,
+   "h": 108.1,
+   "z": -30.0
+  },
+  {
+   "name": "Washer M4 mast base 3",
+   "g": 0.3,
+   "x": 42.0,
+   "h": 108.1,
+   "z": -90.0
+  },
+  {
+   "name": "Washer M4 mast base 4",
+   "g": 0.3,
+   "x": 42.0,
+   "h": 108.1,
+   "z": -30.0
+  },
+  {
+   "name": "Insert M3 head mount 1",
+   "g": 0.3,
+   "x": -18.5,
+   "h": 764.7,
+   "z": -60.0
+  },
+  {
+   "name": "Insert M3 head mount 2",
+   "g": 0.3,
+   "x": 28.0,
+   "h": 764.7,
+   "z": -60.0
+  },
+  {
+   "name": "Insert M3 head mount 3",
+   "g": 0.3,
+   "x": -72.0,
+   "h": 764.6,
+   "z": -90.0
+  },
+  {
+   "name": "Insert M3 head mount 4",
+   "g": 0.3,
+   "x": -72.0,
+   "h": 764.6,
+   "z": -30.0
+  },
+  {
+   "name": "Insert M3 head mount 5",
+   "g": 0.3,
+   "x": 72.0,
+   "h": 764.6,
+   "z": -90.0
+  },
+  {
+   "name": "Insert M3 head mount 6",
+   "g": 0.3,
+   "x": 72.0,
+   "h": 764.6,
+   "z": -30.0
+  },
+  {
+   "name": "Screw M2x8 pan servo flange 1",
+   "g": 0.3,
+   "x": -8.5,
+   "h": 788.6,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M2x8 pan servo flange 2",
+   "g": 0.3,
+   "x": 20.1,
+   "h": 788.6,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M2x7 tilt servo 1",
+   "g": 0.3,
+   "x": -31.9,
+   "h": 809.9,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M2x7 tilt servo 2",
+   "g": 0.3,
+   "x": -31.9,
+   "h": 838.5,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M2x8 camera clamp 1",
+   "g": 0.3,
+   "x": -18.2,
+   "h": 822.0,
+   "z": -60.0
+  },
+  {
+   "name": "Screw M2x8 camera clamp 2",
+   "g": 0.3,
+   "x": -18.2,
+   "h": 815.5,
+   "z": -60.0
+  },
+  {
+   "name": "Insert M3 brace plate 1",
+   "g": 0.3,
+   "x": -79.0,
+   "h": 29.4,
+   "z": -110.0
+  },
+  {
+   "name": "Insert M3 brace skirt 1",
+   "g": 0.3,
+   "x": -79.0,
+   "h": 67.5,
+   "z": -122.1
+  },
+  {
+   "name": "Insert M3 brace plate 2",
+   "g": 0.3,
+   "x": -79.0,
+   "h": 29.4,
+   "z": 110.0
+  },
+  {
+   "name": "Insert M3 brace skirt 2",
+   "g": 0.3,
+   "x": -79.0,
+   "h": 67.5,
+   "z": 122.1
+  },
+  {
+   "name": "Insert M3 brace plate 3",
+   "g": 0.3,
+   "x": 79.0,
+   "h": 29.4,
+   "z": -110.0
+  },
+  {
+   "name": "Insert M3 brace skirt 3",
+   "g": 0.3,
+   "x": 79.0,
+   "h": 67.5,
+   "z": -122.1
+  },
+  {
+   "name": "Insert M3 brace plate 4",
+   "g": 0.3,
+   "x": 79.0,
+   "h": 29.4,
+   "z": 110.0
+  },
+  {
+   "name": "Insert M3 brace skirt 4",
+   "g": 0.3,
+   "x": 79.0,
+   "h": 67.5,
+   "z": 122.1
+  },
+  {
+   "name": "Set screw M3x6 rib 1",
+   "g": 0.3,
+   "x": 12.8,
+   "h": 277.4,
+   "z": -47.2
+  },
+  {
+   "name": "Set screw M3x6 rib 2",
+   "g": 0.3,
+   "x": 12.8,
+   "h": 440.7,
+   "z": -47.2
+  },
+  {
+   "name": "Set screw M3x6 rib 3",
+   "g": 0.3,
+   "x": 12.8,
+   "h": 604.1,
+   "z": -47.2
+  }
+ ],
+ "ground_clearance_mm": {
+  "value": 23.5,
+  "lowest_part": "Bottom plate",
+  "requirement": 20.0
+ },
+ "gaps_mm": {
+  "tyre FR to skirt": 4.56,
+  "tyre FR to motor block (cap)": 3.5,
+  "tyre FR to bottom plate": 3.5,
+  "wheel hub FR to face screws": 1.85,
+  "encoder FR to centre ballast": 3.0,
+  "front ballast to motor cap FR": 1.0,
+  "lidar to tower": 19.25,
+  "camera pod to e-stop (pan 0)": 18.12,
+  "pan servo horn to cover": 3.01
+ },
+ "lidar": {
+  "scan_plane_y": 133.5,
+  "height_above_floor": 157.0,
+  "head_centre_xz": [
+   0.0,
+   77.21
+  ],
+  "tower_blocked_deg": 77.3,
+  "note": "sector behind the robot centred on 180 deg; mask it in the lidar driver (ydlidar_ros2_driver: angle_min/angle_max or ignore_array)"
+ },
+ "drive": {
+  "mass_kg": 5.433,
+  "per_wheel_load_kg": 1.36,
+  "torque_kgcm_per_motor": {
+   "flat": 0.14,
+   "2 deg": 0.31,
+   "5 deg ramp": 0.56,
+   "pivot mu 0.5": 2.89,
+   "pivot mu 0.7": 4.05,
+   "pivot mu 0.9": 5.2
+  },
+  "speed_m_s_at_85rpm": 0.31,
+  "speed_m_s_no_load_110rpm": 0.4
+ },
+ "mast": {
+  "I_mm4": 17329,
+  "k_N_per_mm": 13.1,
+  "head_mass_g": 296,
+  "first_mode_Hz_tube_only": 30.0,
+  "note": "tube alone; the tower shell and ribs make the real mast much stiffer"
+ },
+ "heights_above_floor_mm": {
+  "plate_underside": 23.5,
+  "middle_plate_top": 68.5,
+  "upper_plate_top": 111.5,
+  "lid_top": 114.0,
+  "tower_top": 767.5,
+  "camera_axis": 830.0,
+  "overall": 853.0
+ },
+ "footprint_mm": {
+  "width_x": 283.0,
+  "length_z": 259.0
+ }
+}

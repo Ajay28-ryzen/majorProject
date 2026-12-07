@@ -1,0 +1,6 @@
+path: "D:/major project/vitals_monitor_reading/01_model_A_screen_detector/v2_retrain/model_a2"
+train: test_unseen/images
+val: test_unseen/images
+nc: 1
+names:
+  0: screen

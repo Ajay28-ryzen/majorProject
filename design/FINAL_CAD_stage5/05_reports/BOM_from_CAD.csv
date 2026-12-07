@@ -1,0 +1,76 @@
+item,qty in CAD,type,material,total mass g (CAD)
+Active buzzer 12 mm 5 V,1,purchased,-,3.0
+Arduino Nano (CH340),1,purchased,-,7.0
+BMS 3S 20 A with balancing,1,purchased,-,10.0
+Blade fuse holder + 10 A fuse + XT60 pair,1,purchased,-,14.0
+Buck converter XL4015 5 A (set to 5.1 V),1,purchased,-,15.0
+Clear acrylic window 1 mm for the pod,1,purchased,-,2.0
+DC jack 5.5 x 2.1 panel mount,1,purchased,-,4.0
+Double-sided foam tape (BMS),1,purchased,-,1.0
+"Emergency stop mushroom 30 mm, NC",1,purchased,-,30.0
+Hex standoff M2.5 x 6 brass F-F,4,purchased,brass,3.2
+Hex standoff M3 x 40 brass F-F,8,purchased,brass,36.0
+IMU MPU6050 GY-521,1,purchased,-,3.0
+KCD1 rocker switch,1,purchased,-,6.0
+LED 5 mm in chrome bezel,3,purchased,-,6.0
+Li-ion cell Samsung INR18650-25R + 3-cell holder,1,purchased,-,166.0
+LiDAR YDLIDAR X4 (with USB adapter board),1,purchased,-,189.0
+"Motor JGB37-520 12 V 110 rpm (ratio ~90, >=3 kg.cm rated, >=10 kg.cm stall) with Hall encoder",4,purchased,-,632.0
+Motor driver TB6612FNG module,2,purchased,-,6.0
+Raspberry Pi 4 Model B 4 GB + 32 GB microSD,1,purchased,-,46.0
+Raspberry Pi 4 heatsink + dual fan,1,purchased,-,40.0
+Servo MG90S metal gear,2,purchased,-,26.8
+"USB camera board 1080p, fixed focus, good low light",1,purchased,-,15.0
+Ultrasonic sensor HC-SR04,2,purchased,-,18.0
+"WS2812B LED strip 60 LED/m, 1 m",1,purchased,-,25.0
+"Wheel 70 x 40 mm, 6 mm bore, set screw",4,purchased,-,240.0
+7 inch HDMI touch display (OPTIONAL),1,optional,-,280.0
+Bottom plate 170 x 230 x 3 aluminium 5052 (laser cut + countersunk),1,laser-cut,Al 5052-H32,267.9
+Middle plate 170 x 230 x 3 cast acrylic (laser cut),1,laser-cut,cast acrylic (PMMA),135.3
+Upper plate 170 x 230 x 3 cast acrylic (laser cut),1,laser-cut,cast acrylic (PMMA),134.9
+"Ballast centre block (mild steel, tapped M4)",1,workshop,mild steel,528.7
+"Ballast front bar (mild steel, tapped M4)",1,workshop,mild steel,410.9
+Mast tube aluminium 6063 30 x 2 x 650 (cut + 10 mm side hole),1,tube,Al 6063-T6,308.3
+Board tray (printed PETG),6,printed,PETG,9.3
+Camera clamp (printed PETG),1,printed,PETG,0.8
+Camera pivot block (printed PETG),1,printed,PETG,0.8
+Head mount / top clamp (printed PETG),1,printed,PETG,86.2
+Mast base clamp (printed PETG),1,printed,PETG,76.7
+Motor cap (printed PETG),4,printed,PETG,109.9
+Motor saddle (printed PETG),4,printed,PETG,54.4
+Pan servo cradle (printed PETG),1,printed,PETG,5.0
+Pan-tilt U bracket (printed PETG),1,printed,PETG,11.8
+Skirt brace (printed PETG),4,printed,PETG,19.3
+Tower rib / mast collar (printed PETG),3,printed,PETG,53.8
+Ultrasonic bracket (printed PETG),2,printed,PETG,8.2
+"Bumper band (printed TPU, dark grey)",1,shell,TPU 95A,59.4
+"Camera pod (printed PETG, white)",1,shell,PETG,41.1
+"Head cap plate (printed PETG, silver)",1,shell,PETG,51.8
+LED diffuser ring (printed clear/white PETG),1,shell,PETG,15.6
+"Pan servo cover (printed PETG, silver)",1,shell,PETG,11.8
+"Skirt + lid quadrant (printed PETG, white)",4,shell,PETG,396.6
+Tower joint sleeve (printed PETG),3,shell,PETG,57.6
+"Tower segment (printed PETG, silver)",4,shell,PETG,762.5
+Heat-set insert M3 x 5.7,34,fastener,brass,11.2
+Nut M3 hex ISO 4032,16,fastener,stainless A2,5.8
+Nut M3 nylock DIN 985,8,fastener,stainless A2,4.9
+Nut M4 nylock DIN 985,6,fastener,stainless A2,7.1
+Screw M2.5x5 pan head ISO 7045,8,fastener,stainless A2,3.4
+Screw M2.5x6 pan head ISO 7045,1,fastener,stainless A2,0.5
+Screw M2.5x8 pan head ISO 7045,4,fastener,stainless A2,2.2
+Screw M2x7 pan head ISO 7045,2,fastener,stainless A2,0.6
+Screw M2x8 pan head ISO 7045,4,fastener,stainless A2,1.3
+Screw M3x10 countersunk ISO 10642,10,fastener,stainless A2,6.4
+Screw M3x10 pan head ISO 7045,4,fastener,stainless A2,3.6
+Screw M3x10 pan head ISO 7045 (pivot),1,fastener,stainless A2,1.0
+Screw M3x25 countersunk ISO 10642,16,fastener,stainless A2,23.7
+Screw M3x30 countersunk ISO 10642,4,fastener,stainless A2,7.0
+Screw M3x6 button head ISO 7380,16,fastener,stainless A2,9.0
+Screw M3x8 button head ISO 7380,20,fastener,stainless A2,13.4
+Screw M3x8 countersunk ISO 10642,4,fastener,stainless A2,2.1
+Screw M3x8 pan head ISO 7045,16,fastener,stainless A2,12.8
+Screw M4x12 countersunk ISO 10642,4,fastener,stainless A2,5.6
+Screw M4x16 socket head ISO 4762,4,fastener,stainless A2,10.9
+Screw M4x20 socket head ISO 4762,2,fastener,stainless A2,6.2
+Set screw M3x6 ISO 4026,3,fastener,stainless A2,1.0
+Washer M4 ISO 7089,4,fastener,stainless A2,1.3

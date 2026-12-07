@@ -1,0 +1,7 @@
+path: "D:/major project/datasets/monitor icu/model_a"
+train: train/images
+val: val/images
+test: test_unseen/images
+nc: 1
+names:
+  0: screen

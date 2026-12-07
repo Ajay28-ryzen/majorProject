@@ -1,0 +1,69 @@
+id,plate,x,z,dia,kind,fastener,purpose,note
+B1,bottom,-35.65,-20.0,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x25 CSK ISO 10642 + M3 nylock in holder post,battery holder,nut captured in printed post pocket
+B2,bottom,-35.65,20.0,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x25 CSK ISO 10642 + M3 nylock in holder post,battery holder,nut captured in printed post pocket
+B3,bottom,35.65,-20.0,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x25 CSK ISO 10642 + M3 nylock in holder post,battery holder,nut captured in printed post pocket
+B4,bottom,35.65,20.0,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x25 CSK ISO 10642 + M3 nylock in holder post,battery holder,nut captured in printed post pocket
+B5,bottom,-14.0,45.0,4.5,"countersunk through (head 8.4, 90 deg) from underside",M4x10 CSK ISO 10642 into tapped M4 steel ballast,ballast block,7 mm thread engagement
+B6,bottom,-14.0,101.0,4.5,"countersunk through (head 8.4, 90 deg) from underside",M4x10 CSK ISO 10642 into tapped M4 steel ballast,ballast block,7 mm thread engagement
+B7,bottom,14.0,45.0,4.5,"countersunk through (head 8.4, 90 deg) from underside",M4x10 CSK ISO 10642 into tapped M4 steel ballast,ballast block,7 mm thread engagement
+B8,bottom,14.0,101.0,4.5,"countersunk through (head 8.4, 90 deg) from underside",M4x10 CSK ISO 10642 into tapped M4 steel ballast,ballast block,7 mm thread engagement
+B9,bottom,-45.0,-99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-left,
+B10,bottom,-45.0,-50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-left,
+B11,bottom,-75.0,-99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-left,
+B12,bottom,-75.0,-50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-left,
+B13,bottom,-45.0,50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-left,
+B14,bottom,-45.0,99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-left,
+B15,bottom,-75.0,50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-left,
+B16,bottom,-75.0,99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-left,
+B17,bottom,45.0,-99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-right,
+B18,bottom,45.0,-50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-right,
+B19,bottom,75.0,-99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-right,
+B20,bottom,75.0,-50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle rear-right,
+B21,bottom,45.0,50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-right,
+B22,bottom,45.0,99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-right,
+B23,bottom,75.0,50.25,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-right,
+B24,bottom,75.0,99.75,3.4,"countersunk through (head 6.5, 90 deg) from underside",M3x10 CSK into M3 heat-set insert in motor saddle,motor saddle front-right,
+M1,middle,-69.55,-66.0,3.4,through,M3x9 pan head from top + M3 nut under plate,TB6612 #1 tray,NUT POCKET needed in the motor cap below (3.2 mm deep)
+M2,middle,-69.55,-58.0,3.4,through,M3x9 pan head from top + M3 nut under plate,TB6612 #1 tray,NUT POCKET needed in the motor cap below (3.2 mm deep)
+M3,middle,-8.05,-66.0,3.4,through,M3x9 pan head from top + M3 nut under plate,TB6612 #2 tray,
+M4,middle,-8.05,-58.0,3.4,through,M3x9 pan head from top + M3 nut under plate,TB6612 #2 tray,
+M5,middle,-69.2,-42.0,3.4,through,M3x9 pan head from top + M3 nut under plate,XL4015 5V tray,
+M6,middle,-69.2,-26.0,3.4,through,M3x9 pan head from top + M3 nut under plate,XL4015 5V tray,
+M7,middle,-52.0,4.25,3.4,through,M3x9 pan head from top + M3 nut under plate,Nano tray,
+M8,middle,-28.0,4.25,3.4,through,M3x9 pan head from top + M3 nut under plate,Nano tray,
+M9,middle,-7.0,3.2,3.4,through,M3x9 pan head from top + M3 nut under plate,IMU tray,
+M10,middle,3.0,3.2,3.4,through,M3x9 pan head from top + M3 nut under plate,IMU tray,
+M13,middle,-59.0,107.0,3.4,through,M3x8 pan head from top + M3 nut under plate,HC-SR04 bracket (z +15 vs old to stay at the front edge),
+M14,middle,-5.0,107.0,3.4,through,M3x8 pan head from top + M3 nut under plate,HC-SR04 bracket (z +15 vs old to stay at the front edge),
+M15,middle,5.0,107.0,3.4,through,M3x8 pan head from top + M3 nut under plate,HC-SR04 bracket (z +15 vs old to stay at the front edge),
+M16,middle,59.0,107.0,3.4,through,M3x8 pan head from top + M3 nut under plate,HC-SR04 bracket (z +15 vs old to stay at the front edge),
+M17,middle,-39.0,16.5,2.7,through,"M2.5x6 hex standoff, screwed from underside with M2.5x6 pan head","Raspberry Pi 4 (58 x 49 pattern, board centred x 0, z 41)",Pi pattern from the Raspberry Pi mechanical drawing: verify with the real board
+M18,middle,-39.0,65.5,2.7,through,"M2.5x6 hex standoff, screwed from underside with M2.5x6 pan head","Raspberry Pi 4 (58 x 49 pattern, board centred x 0, z 41)",Pi pattern from the Raspberry Pi mechanical drawing: verify with the real board
+M19,middle,19.0,16.5,2.7,through,"M2.5x6 hex standoff, screwed from underside with M2.5x6 pan head","Raspberry Pi 4 (58 x 49 pattern, board centred x 0, z 41)",Pi pattern from the Raspberry Pi mechanical drawing: verify with the real board
+M20,middle,19.0,65.5,2.7,through,"M2.5x6 hex standoff, screwed from underside with M2.5x6 pan head","Raspberry Pi 4 (58 x 49 pattern, board centred x 0, z 41)",Pi pattern from the Raspberry Pi mechanical drawing: verify with the real board
+M21,middle,-65.0,-80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),head pocket in the motor cap below
+M22,middle,-65.0,80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),head pocket in the motor cap below
+M23,middle,0.0,-80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),
+M24,middle,0.0,80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),"under it the ballast top is 4 mm below the plate: use a 3 mm low-head screw (DIN 7984), about 1 mm spare"
+M25,middle,65.0,-80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),head pocket in the motor cap below
+M26,middle,65.0,80.0,5.5,through,M5x10 low-head screw from underside into hex standoff,hex standoff 10 AF x 38 (to upper plate),head pocket in the motor cap below
+U1,upper,-65.0,-80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U2,upper,-65.0,80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U3,upper,0.0,-80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U4,upper,0.0,80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U5,upper,65.0,-80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U6,upper,65.0,80.0,5.5,through,M5x10 screw from top into hex standoff,hex standoff top,
+U7,upper,60.0,40.0,0,cutout 21 x 15,KCD1 rocker snap-in,master switch,"rectangular cutout, 0.5 mm corner radius"
+U8,upper,-60.0,62.0,8.2,through,5 mm LED chrome barrel + lock nut,status LED,
+U9,upper,-60.0,48.0,8.2,through,5 mm LED chrome barrel + lock nut,status LED,
+U10,upper,-60.0,34.0,8.2,through,5 mm LED chrome barrel + lock nut,status LED,
+U11,upper,-50.8,85.0,1.4,through,buzzer pins + hot-glue ring,buzzer,
+U12,upper,-43.2,85.0,1.4,through,buzzer pins + hot-glue ring,buzzer,
+U13,upper,-55.0,-90.0,4.5,through,M4x12 pan head from underside into heat-set insert in mast base clamp,mast base clamp (bending moment),
+U14,upper,-55.0,-30.0,4.5,through,M4x12 pan head from underside into heat-set insert in mast base clamp,mast base clamp (bending moment),
+U15,upper,55.0,-90.0,4.5,through,M4x12 pan head from underside into heat-set insert in mast base clamp,mast base clamp (bending moment),
+U16,upper,55.0,-30.0,4.5,through,M4x12 pan head from underside into heat-set insert in mast base clamp,mast base clamp (bending moment),
+U17,upper,0.0,-60.0,20.0,through,cable grommet,wiring up the hollow mast,matching bore in clamp
+T1,mast-top,59.0,-60.0,16.4,through,e-stop threaded stem + ring nut,emergency stop,as modelled (+10 in x)
+T2,mast-top,-21.5,-60.0,3.0,tapped M3 (3.0 core),M3x7.5 CSK into cradle,pan-servo cradle,as modelled (+10 in x)
+T3,mast-top,21.5,-60.0,3.0,tapped M3 (3.0 core),M3x7.5 CSK into cradle,pan-servo cradle,as modelled (+10 in x)

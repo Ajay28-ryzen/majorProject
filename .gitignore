@@ -1,0 +1,55 @@
+# --- Python environments & caches ---
+venv/
+venv_*/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Datasets (large; keep local, document source in README/docs) ---
+datasets/
+**/raw_dataset/
+**/raw_datasets/
+**/_unused_datasets/
+**/external_test_set/
+obstacle_detection_corridor/obstacle_dataset/
+obstacle_detection_corridor/background_frames/
+obstacle_detection_corridor/_work/
+model_a_dataset/
+
+# --- Training outputs & logs (large / regenerable) ---
+runs/
+**/training_runs/
+**/test_sets/
+vitals_monitor_reading/run_log.txt
+
+# --- Archives & leftovers ---
+*.zip
+_duplicates_and_leftovers_safe_to_delete/
+
+# --- Originals of weights (trained_models/ holds the tracked copies) ---
+vitals_monitor_reading/00_shared_environment/*.pt
+vitals_monitor_reading/**/weights/
+obstacle_detection_corridor/**/*.pt
+obstacle_detection_corridor/**/*.onnx
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+*.code-workspace.bak
+
+# --- Image/label datasets inside model folders (YOLO/Roboflow layout) ---
+**/images/
+**/labels/
+**/train/
+**/valid/
+**/val/
+**/test/
+
+# --- Regenerated / downloadable ---
+*.cache
+**/yolov8n.pt
+**/yolov8s.pt

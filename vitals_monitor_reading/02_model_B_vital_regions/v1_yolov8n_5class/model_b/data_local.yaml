@@ -1,0 +1,11 @@
+path: "D:/major project/datasets/monitor icu/model_b"
+train: train/images
+val: val/images
+test: test/images
+nc: 5
+names:
+  0: BP
+  1: HR
+  2: PULSE
+  3: RESP
+  4: SPO2
