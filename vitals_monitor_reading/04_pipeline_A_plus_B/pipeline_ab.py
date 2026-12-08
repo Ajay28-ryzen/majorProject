@@ -4,8 +4,8 @@ r"""Integrated pipeline: Model A (find the monitor screen) -> Model B (find the 
     python pipeline_ab.py images [folder_or_image]    annotated results + region crops + results.json
     python pipeline_ab.py webcam [--cam 1]           live camera (s = save the current frame and readings, q = quit)
     python pipeline_ab.py video path\to\video.mp4
-    python pipeline_ab.py snapshot [N]                robot mode: grab N frames (default 15) from the camera, vote, save one result
-Flags: --noshow (save only)  --a FILE  --b FILE (weights)  --confa 0.25  --confb 0.25  --noretry (turn the screen retry pass off)  --fast (skip the crop-vs-whole check)
+    python pipeline_ab.py snapshot [N] [--cam 1]      robot mode: grab N frames (default 15) from the camera, vote, save one result
+Flags: --noshow (no windows; webcam/video then print readings until Ctrl+C)  --a FILE  --b FILE (weights)  --confa 0.25  --confb 0.25  --noretry (turn the screen retry pass off)  --fast (skip the crop-vs-whole check)
        --noread (locate the vitals only, do not read the numbers)  --minconf 0 (reject reads below this EasyOCR confidence; off by default)
 Reading (Model C, vital_reader.py): needs EasyOCR (install_reader.bat). A number that is not believable for that vital
 (SpO2 above 100, a decimal point in HR, BP with systolic below diastolic, ...) is REJECTED, shown as "?", never guessed.
@@ -85,6 +85,8 @@ class Pipeline:
             screen = dict(box=[round(v, 1) for v in (x0, y0, x1, y1)], conf=round(conf, 3), how=how,
                           share_pct=round(100 * (x1 - x0) * (y1 - y0) / (W * H), 1))
             ox, oy, view = int(x0), int(y0), img[int(y0):int(y1), int(x0):int(x1)]
+            if min(view.shape[:2]) < 8:            # a degenerate screen box would crash Model B: use the whole frame
+                ox, oy, view, mode = 0, 0, img, "screen box too small -> B on whole frame"
         else:
             mode = "A found no screen -> B on whole frame (fallback)"
         rb = self.B.predict(view, imgsz=self.szb, conf=self.cb, device=self.dev, verbose=False)[0]
@@ -175,6 +177,20 @@ def values_text(best):
     return ", ".join(f"{c} {best[c].get('value') or '?'}" for c in sorted(best, key=lambda c: order.index(c) if c in order else 9)) or "none"
 
 
+def save_json(obj, path):
+    with open(path, "w") as f:
+        json.dump(obj, f, indent=1)
+
+
+def open_camera(cam):
+    """Open camera number `cam` and ask for HD (small digits read much better than at 640x480)."""
+    import cv2
+    cap = cv2.VideoCapture(cam, cv2.CAP_DSHOW) if os.name == "nt" else cv2.VideoCapture(cam)
+    cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+    cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+    return cap
+
+
 def fit(img, max_h=900, max_w=1500):
     import cv2
     h, w = img.shape[:2]
@@ -188,7 +204,10 @@ def main():
 
     def opt(name, default=None):
         if name in argv:
-            i = argv.index(name); v = argv[i + 1]; del argv[i:i + 2]; return v
+            i = argv.index(name)
+            if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+                sys.exit(f"{name} needs a value, for example: {name} 1")
+            v = argv[i + 1]; del argv[i:i + 2]; return v
         return default
     a_w, b_w = opt("--a"), opt("--b")
     ca, cb = float(opt("--confa", 0.25)), float(opt("--confb", 0.25))
@@ -226,24 +245,34 @@ def main():
     rest = args[1] if len(args) > 1 else None
 
     if mode == "images":
-        src = rest or os.path.join(base, "demo_images")
-        files = sorted(f for f in glob.glob(os.path.join(src, "**", "*"), recursive=True) if f.lower().endswith(EXT)) if os.path.isdir(src) else [src]
+        src = os.path.abspath(rest or os.path.join(base, "demo_images"))
+        out = os.path.join(base, "pipeline_results")
+        if not os.path.exists(src):
+            sys.exit(f"Not found: {src}")
+        if os.path.isdir(src):
+            files = sorted(f for f in glob.glob(os.path.join(src, "**", "*"), recursive=True)
+                           if f.lower().endswith(EXT) and not os.path.abspath(f).startswith(out + os.sep))   # never re-read our own outputs
+        else:
+            files = [src]
         if not files:
             sys.exit(f"No images in {src}")
-        out = os.path.join(base, "pipeline_results"); os.makedirs(out, exist_ok=True)
+        os.makedirs(out, exist_ok=True)
         allres = {}
         for i, f in enumerate(files, 1):
             img = cv2.imread(f)
             if img is None:
+                print(f"[{i}/{len(files)}] could not open {f}, skipped")
                 continue
             res = P.run(img)
-            allres[os.path.basename(f)] = res
-            print(f"[{i}/{len(files)}] {os.path.basename(f)[:44]:44s} screen={('yes' if res['screen']['how'] == 'A' else 'RETRY') if res['screen'] else 'NO '}  "
+            # name = path inside the folder, so two "img1.jpg" in different subfolders do not overwrite each other
+            name = os.path.relpath(f, src).replace(os.sep, "__") if os.path.isdir(src) else os.path.basename(f)
+            allres[name] = res
+            print(f"[{i}/{len(files)}] {name[:44]:44s} screen={('yes' if res['screen']['how'] == 'A' else 'RETRY') if res['screen'] else 'NO '}  "
                   f"{'values' if P.reader else 'regions'}: {values_text(res['best']) if P.reader else ', '.join(sorted(res['best'])) or 'none'}  "
                   f"({res['ms_A']}+{res['ms_B']}+{res['ms_C']} ms)")
             ann = draw(img, res)
-            cv2.imwrite(os.path.join(out, os.path.basename(f)), ann)
-            cdir = os.path.join(out, "region_crops", os.path.splitext(os.path.basename(f))[0])
+            cv2.imwrite(os.path.join(out, name), ann)
+            cdir = os.path.join(out, "region_crops", os.path.splitext(name)[0])
             for old in glob.glob(os.path.join(cdir, "*.jpg")):     # crops from an earlier run must not linger
                 os.remove(old)
             for cls, r in res["best"].items():                      # save the best crop per class for digit reading
@@ -255,7 +284,7 @@ def main():
                 if cv2.waitKey(0) & 0xFF in (ord("q"), 27):
                     break
         cv2.destroyAllWindows()
-        json.dump(allres, open(os.path.join(out, "results.json"), "w"), indent=1)
+        save_json(allres, os.path.join(out, "results.json"))
         first = sum(1 for r in allres.values() if r["screen"] and r["screen"]["how"] == "A")
         retry = sum(1 for r in allres.values() if r["screen"] and r["screen"]["how"] != "A")
         full = sum(1 for r in allres.values() if {"HR", "BP", "SPO2", "RESP"} <= set(r["best"]))
@@ -270,16 +299,14 @@ def main():
             os.startfile(out)
     elif mode in ("webcam", "video"):
         if mode == "webcam":
-            cap = cv2.VideoCapture(cam, cv2.CAP_DSHOW) if os.name == "nt" else cv2.VideoCapture(cam)
-            cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)      # ask for HD: small digits read much better than at 640x480
-            cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+            cap = open_camera(cam)
         else:
             cap = cv2.VideoCapture(rest or "")
         if not cap.isOpened():
             sys.exit("Could not open the camera / video." + (" Close other apps using the camera, or try --cam 1." if mode == "webcam" else ""))
         save_dir = os.path.join(base, "pipeline_results", "webcam_saves")
         print("Live view started. Hold a monitor (or a monitor photo on your phone) in front of the camera.")
-        print("Keys in the video window:  s = save this frame and its readings,  q = quit\n")
+        print("Press Ctrl+C to stop.\n" if noshow else "Keys in the video window:  s = save this frame and its readings,  q = quit\n")
         fps, last, last_txt = 0.0, time.time(), None
         mem, V = dict(box=None, conf=0, age=0), Voter(10)
         while True:
@@ -298,6 +325,8 @@ def main():
                 if txt != last_txt:
                     print(f"[{time.strftime('%H:%M:%S')}] {txt}")
                     last_txt = txt
+            if noshow:                                   # no window: just keep printing readings until Ctrl+C
+                continue
             cv2.imshow("Vitals reader live (s = save, q = quit)", fit(ann))
             key = cv2.waitKey(1) & 0xFF
             if key in (ord("q"), 27):
@@ -307,14 +336,14 @@ def main():
                 stem = time.strftime("%Y%m%d_%H%M%S")
                 cv2.imwrite(os.path.join(save_dir, f"{stem}_annotated.jpg"), ann)
                 cv2.imwrite(os.path.join(save_dir, f"{stem}_camera.jpg"), fr)
-                json.dump(dict(time=stem, screen=res["screen"], vitals=voted), open(os.path.join(save_dir, f"{stem}.json"), "w"), indent=1)
+                save_json(dict(time=stem, screen=res["screen"], vitals=voted), os.path.join(save_dir, f"{stem}.json"))
                 print(f"Saved {stem} to {save_dir}")
         cap.release(); cv2.destroyAllWindows()
     elif mode == "snapshot":                      # robot mode: vote over N frames, save region crops + results.json
         n = int(rest) if rest and rest.isdigit() else 15
-        cap = cv2.VideoCapture(0, cv2.CAP_DSHOW) if os.name == "nt" else cv2.VideoCapture(0)
+        cap = open_camera(cam)                   # was always camera 0 at low resolution, ignoring --cam
         if not cap.isOpened():
-            sys.exit("Could not open the camera.")
+            sys.exit("Could not open the camera. Close other apps using the camera, or try --cam 1.")
         mem, V, last_fr, last_res = dict(box=None, conf=0, age=0), Voter(n), None, None
         for _ in range(5):
             cap.read()                           # let the camera auto-exposure settle
@@ -332,7 +361,7 @@ def main():
         for cls, r in voted.items():
             x0, y0, x1, y1 = map(int, r["box"])
             cv2.imwrite(os.path.join(out, f"{cls}.jpg"), last_fr[max(0, y0):y1, max(0, x0):x1])
-        json.dump(dict(frames=n, screen=last_res["screen"], vitals=voted), open(os.path.join(out, "snapshot.json"), "w"), indent=1)
+        save_json(dict(frames=n, screen=last_res["screen"], vitals=voted), os.path.join(out, "snapshot.json"))
         found = ", ".join(c + " (" + r["seen"] + ")" for c, r in voted.items()) or "nothing found"
         print(f"Voted over {n} frames: {found}")
         if P.reader:
@@ -343,4 +372,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:                    # Ctrl+C (the way to stop webcam/video with --noshow)
+        print("\nStopped.")
